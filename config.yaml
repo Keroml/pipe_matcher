@@ -1,0 +1,13 @@
+files:
+  2022: data/raw/2022год_НГП.xlsx
+  2023: data/raw/2023год_НГП.xlsx
+sheets: ["НГП", "ОБС, НКТ"]
+input_column: Полное наименование МТР
+target_column: Замены
+random_state: 42
+validation_fraction: 0.15
+test_fraction: 0.15
+ngram_range: [2, 4]
+seamless_boost: 0.05
+confidence_threshold: 0.35
+ranking: support
